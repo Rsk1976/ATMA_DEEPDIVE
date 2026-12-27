@@ -1,6 +1,6 @@
 # ATMA Deep Dive
 
-**Open it here: https://rsk1976.github.io/ATMA_DEEPDIVE/**
+
 
 **ATMA screens, from the job to the finished design: https://rsk1976.github.io/ATMA_DEEPDIVE/screens/**
 
